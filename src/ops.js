@@ -274,6 +274,7 @@ class OpHexlify extends OpUnary {
     if (msg.length === 0) {
       console.error('Can\'t hexlify an empty message')
     }
+    return Utils.toBytes(Utils.bytesToHex(msg))
   }
 
   static deserializeFromTag (ctx, tag) {
