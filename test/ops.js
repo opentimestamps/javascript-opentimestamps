@@ -35,3 +35,9 @@ test('Ops.Prepend()', assert => {
   assert.equals('0011', Utils.bytesToHex(call))
   assert.end()
 })
+
+test('Ops.Hexlify()', assert => {
+  const result = new Ops.OpHexlify().call(Utils.hexToBytes('0aff'))
+  assert.equals('30616666', Utils.bytesToHex(result))
+  assert.end()
+})
